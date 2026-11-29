@@ -2,8 +2,8 @@ from PIL import Image  # needs pillow to work
 from PIL import ImageDraw
 from PIL import ImageFont # https://youtu.be/0T_dF7QwOfU?si=ksOAIwwgc1FsgLxd used to find out how to write on an image
 
-character_sheet= Image.open("C:/Users/derrk/Desktop/School work/Intro-To-Programming/Projects/Final Project/nimblesheet.png")
-font1 = ImageFont.truetype("arial",35)
+character_sheet= Image.open('Projects/Final Project/nimblesheet.png')
+font1 = ImageFont.truetype('arial',35)
 draw= ImageDraw.Draw(character_sheet)
 # Name= input( 'what would you like the name of the character to be: ')
 draw.text((25,127),'it worked',font=font1,fill=(0,0,0),) # Character name
@@ -31,10 +31,10 @@ draw.text((345,613),'7',font=font1,fill=(0,0,0),) # Character Insight
 draw.text((490,613),'8',font=font1,fill=(0,0,0),) # Character Naturecraft
 draw.text((345,700),'9',font=font1,fill=(0,0,0),) # Character Perception
 draw.text((345,520),'1',font=font1,fill=(0,0,0),) # Charater Might
-character_sheet.save(f"C:/Users/derrk/Desktop/School work/Intro-To-Programming/Projects/Final Project/charater sheet.png")
+character_sheet.save('Projects/Final Project/charater sheet.png')
 
-character_sheet= Image.open("C:/Users/derrk/Desktop/School work/Intro-To-Programming/Projects/Final Project/charater sheet.png")
-font1 = ImageFont.truetype("arial",20)
+character_sheet= Image.open("Projects/Final Project/charater sheet.png")
+font1 = ImageFont.truetype('arial',20)
 draw= ImageDraw.Draw(character_sheet)
 str_= '+'
 if str_ == '+':
@@ -68,5 +68,5 @@ elif wis_ == '-':
 elif wis_ == '=':  
     draw.text((42,723),'',font=font1,fill=(0,0,0),)
 character_sheet.show()   
-character_sheet.save(f"C:/Users/derrk/Desktop/School work/Intro-To-Programming/Projects/Final Project/charater sheet.png")
+character_sheet.save('Projects/Final Project/charater sheet.png')
 # https://youtu.be/0T_dF7QwOfU?si=ksOAIwwgc1FsgLxd other part of writing on an image
