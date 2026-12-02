@@ -52,7 +52,7 @@ elif dex_ == '-':
 elif dex_ == '=':  
     draw.text((42,723),'',font=font1,fill=(0,0,0),)
 
-int_='+'
+int_='-'
 if int_ == '+':
     draw.text((42,554),'▲',font=font1,fill=(0,0,0),)
 elif int_ == '-':
@@ -60,7 +60,7 @@ elif int_ == '-':
 elif int_ == '=':  
     draw.text((42,723),'',font=font1,fill=(0,0,0),)
 
-wis_='+'
+wis_='-'
 if wis_ == '+':
     draw.text((42,665),'▲',font=font1,fill=(0,0,0),)
 elif wis_ == '-':
