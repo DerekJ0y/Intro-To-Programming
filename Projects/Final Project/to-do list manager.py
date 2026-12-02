@@ -22,9 +22,9 @@ while answer!= 'end':
             for line in lines:
                 list.write(line + '\n')
         with open(filepath,'r')as list:
-            for todo_list in list:
+            for line in list:
                 if line.strip():
-                    print(todo_list)
+                    print(line.strip())
 
     else:
         print('invalid input')
