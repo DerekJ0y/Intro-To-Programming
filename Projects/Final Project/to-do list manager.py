@@ -7,7 +7,7 @@ if answer == 'add':
     with open(filepath, 'a') as list:
         list.write('\n' + ask)
 elif answer == 'remove':
-    ask = input('what task would you like to remove to the list: ') #https://pynative.com/python-delete-lines-from-file/ used to find how to delete specific line
+    ask = input('what task would you like to remove to the list: ').lower #https://pynative.com/python-delete-lines-from-file/ used to find how to delete specific line
     with open(filepath, 'r') as list:
         lines = list.readlines()
     with open(filepath, 'w')as list:
