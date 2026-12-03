@@ -1,7 +1,6 @@
-Make the bed 
-Do the laundry 
-Wash dishes 
-Vacuum the house 
-Take out the trash 
-Clean the bathroom 
-Mow the lawn
+clean the bathroom
+wash dishes
+do the laundry
+make the bed
+take out the trash
+vacuum the house
