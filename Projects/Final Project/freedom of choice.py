@@ -69,18 +69,18 @@ stats= {'standard':'+2, +2, 0, -1',
         'min-max':'+3, +1, -1, -1'}
 def race_option():
     for race in races.keys():
-        print(race+'\n')
+        print(race)
 
 def class_option():
     for classe in classes.keys():
-        print(classe +'\n')
+        print(classe)
 
 def background_option():
     for background in backgrounds.keys():
-        print(background+'\n')
+        print(background)
 def stat_option():
     for stat in stats.keys():
-        print(stat+'\n')
+        print(stat)
 
 
 print('This program is used to create a playable level one class for the TTRPG Nimble.')
@@ -102,7 +102,7 @@ if choose == 'choose':
 else:
     print('Invalid Syntax') # https://replit.com/discover/how-to-end-a-program-in-python
     exit()
-
+os.system('cls')
 print('Seacond we are going to have you choose a class for your character to be. There are 12 classes' ) # Class chose
 print('Your class options are: ')
 print('')
@@ -120,7 +120,7 @@ if choose == 'choose':
 else:
     print('Invalid Syntax')
     exit()
-
+os.system('cls')
 print('Third we are going to have you choose a background for your character to be. There are 23 backgrounds. These are mostly used for roleplaying perposes. But, there are some that have characters changes.' ) # Background chose
 print('Your background options are: ')
 print('')
@@ -139,7 +139,7 @@ if choose == 'choose':
 else:
     print('Invalid Syntax')
     exit()
-
+os.system('cls')
 print('Fourth we are going to have you choose a stat spread for your character to be. There are only 3 options' ) # stat chose
 print('Your stat options are: ')
 print('')
@@ -159,6 +159,7 @@ if choose == 'choose':
 else:
     print('Invalid Syntax')
     exit()
+
 name = input('what name would you like your character to be called: ').capitalize()
 nickname=input('what nickname would you like your character to be called: ').capitalize()
 max_wounds=6
@@ -982,7 +983,7 @@ max_hp=str(max_hp)
 max_wounds=str(max_wounds)
 
 character_sheet= Image.open('Projects/Final Project/nimblesheet.png')
-font1 = ImageFont.truetype('arial',35)
+font1 = ImageFont.truetype('arial',30)
 draw= ImageDraw.Draw(character_sheet)
 draw.text((25,127),name,font=font1,fill=(0,0,0),) # Character name
 draw.text((372,127),nickname,font=font1,fill=(0,0,0),) # Character nickname
@@ -990,7 +991,6 @@ draw.text((613,127),race_chose,font=font1,fill=(0,0,0),) # Character Ancestry
 draw.text((27,197),class_chose,font=font1,fill=(0,0,0),) # Character Class
 draw.text((295,197),'1',font=font1,fill=(0,0,0),) # Character Level
 draw.text((372,197),size,font=font1,fill=(0,0,0),) # Character Size
-draw.text((613,197),background_chose,font=font1,fill=(0,0,0),) # Character Background
 draw.text((38,347),strength,font=font1,fill=(0,0,0),) # Character Strength
 draw.text((38,457),Dexterity,font=font1,fill=(0,0,0),) # Character Dexterity
 draw.text((38,574),Intelligence,font=font1,fill=(0,0,0),) # Character Intelligence
@@ -1024,37 +1024,84 @@ draw.text((620,353),item2,font=font1,fill=(0,0,0),) # Charater item 2
 draw.text((620,381),item3,font=font1,fill=(0,0,0),) # Charater item 3
 draw.text((620,408),item4,font=font1,fill=(0,0,0),) # Charater item 4
 
-
 if str_ == '+': # str advantage or disabvantage
-    draw.text((38,330),'▲',font=font1,fill=(0,0,0),)
+    draw.text((46,329),'▲',font=font1,fill=(0,0,0),)
 elif str_ == '-':
-    draw.text((38,386),'▼',font=font1,fill=(0,0,0),)
+    draw.text((46,385),'▼',font=font1,fill=(0,0,0),)
 elif str_ == '=':  
-    draw.text((38,723),'',font=font1,fill=(0,0,0),)
-
+    draw.text((42,723),'',font=font1,fill=(0,0,0),)
 
 if dex_ == '+': # dex advantage or disadvantage
-    draw.text((38,441),'▲',font=font1,fill=(0,0,0),)
+    draw.text((46,440),'▲',font=font1,fill=(0,0,0),)
 elif dex_ == '-':
-    draw.text((38,497),'▼',font=font1,fill=(0,0,0),)
+    draw.text((46,496),'▼',font=font1,fill=(0,0,0),)
 elif dex_ == '=':  
-    draw.text((38,723),'',font=font1,fill=(0,0,0),)
-
+    draw.text((42,723),'',font=font1,fill=(0,0,0),)
 
 if int_ == '+': # int advantage or disadvantage
-    draw.text((38,552),'▲',font=font1,fill=(0,0,0),)
+    draw.text((46,552),'▲',font=font1,fill=(0,0,0),)
 elif int_ == '-':
-    draw.text((38,608),'▼',font=font1,fill=(0,0,0),)
+    draw.text((46,607),'▼',font=font1,fill=(0,0,0),)
 elif int_ == '=':  
-    draw.text((38,723),'',font=font1,fill=(0,0,0),)
-
+    draw.text((42,723),'',font=font1,fill=(0,0,0),)
 
 if wil_ == '+': # will advantage or disadvange
-    draw.text((38,663),'▲',font=font1,fill=(0,0,0),)
+    draw.text((46,663),'▲',font=font1,fill=(0,0,0),)
 elif wil_ == '-':
-    draw.text((38,719),'▼',font=font1,fill=(0,0,0),)
+    draw.text((46,717),'▼',font=font1,fill=(0,0,0),)
 elif wil_ == '=':  
     draw.text((42,723),'',font=font1,fill=(0,0,0),)
+character_sheet.save('Projects/Final Project/charater sheet.png')
+
+character_sheet= Image.open("Projects/Final Project/charater sheet.png")
+draw= ImageDraw.Draw(character_sheet)
+if background_chose=='taste for the finer things':
+    font1 = ImageFont.truetype('arial',20)
+if background_chose=='(secretly) undead':
+    font1 = ImageFont.truetype('arial',25)
+if background_chose=='wily underdog':
+    font1 = ImageFont.truetype('arial',30)
+if background_chose=='academy dropout':
+    font1 = ImageFont.truetype('arial',25)
+if background_chose=='wild one':
+    font1 = ImageFont.truetype('arial',30)
+if background_chose=='survivalist':
+    font1 = ImageFont.truetype('arial',30)
+if background_chose=='accidental acrobat':
+    font1 = ImageFont.truetype('arial',20)
+if background_chose=='history buff':
+    font1 = ImageFont.truetype('arial',30)
+if background_chose=='home at sea':
+    font1 = ImageFont.truetype('arial',30)
+if background_chose=='back out of retirement':
+    font1 = ImageFont.truetype('arial',20)
+if background_chose=='tradesman':
+    font1 = ImageFont.truetype('arial',30)
+if background_chose=="so dumb I'm smart sometimes":
+    font1 = ImageFont.truetype('arial',16)
+if background_chose=="haunted past":
+    font1 = ImageFont.truetype('arial',30)
+if background_chose=="bumblewise":
+    font1 = ImageFont.truetype('arial',30)
+if background_chose=="acrobat":
+    font1 = ImageFont.truetype('arial',30)
+if background_chose=="fey touched":
+    font1 = ImageFont.truetype('arial',30)
+if background_chose=="made a bad choice":
+    font1 = ImageFont.truetype('arial',25)
+if background_chose=="(former) con artist":
+    font1 = ImageFont.truetype('arial',25)
+if background_chose=="at home underground":
+    font1 = ImageFont.truetype('arial',20)
+if background_chose=="what? i've been around":
+    font1 = ImageFont.truetype('arial',20)
+if background_chose=="devoted protector":
+    font1 = ImageFont.truetype('arial',25)
+if background_chose=="fearless":
+    font1 = ImageFont.truetype('arial',30)
+if background_chose=="raised by goblins":
+    font1 = ImageFont.truetype('arial',25)
+draw.text((613,197),background_chose,font=font1,fill=(0,0,0),) # Character Background
 character_sheet.show()   
 character_sheet.save('Projects/Final Project/charater sheet.png')
-# https://youtu.be/0T_dF7QwOfU?si=ksOAIwwgc1FsgLxd other part of writing on an image
+# https://youtu.be/0T_dF7QwOfU?si=ksOAIwwgc1FsgLxd other part of writing on an imageelf
