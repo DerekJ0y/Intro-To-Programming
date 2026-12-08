@@ -621,110 +621,17 @@ elif race_chose == 'changeling':
 elif race_chose == 'human':
     size='medium'
     initiative=initiative+1
-    number_of_skills=input('Would you like to add a +1 to 2 skills or +2 to 1 skill(1 or 2): ')
-    if number_of_skills =="1":
-        skill=input('What skill would you like to add a +2 to: ').lower()
-        if skill=='might':
-            might=might+2
+    might=might+1
+    arcana=arcana+1
+    examination=examination+1
+    finesse=finesse+1
+    influence=influence+1
+    insight=insight+1
+    lore=lore+1
+    naturecraft=naturecraft+1
+    perception=perception+1
+    stealth=stealth+1
 
-        elif skill=='arcana':
-            arcana=arcana+2
-            
-        elif skill=='examination':
-            examination=examination+2
-
-        elif skill=='finesse':
-            finesse=finesse+2
-
-        elif skill=='influence':
-            influence=influence+2
-
-        elif skill=='insight':
-            insight=insight+2
-
-        elif skill=='lore':
-            lore=lore+2
-
-        elif skill=='naturecraft':
-            naturecraft=naturecraft+2
-
-        elif skill=='perception':
-            perception=perception+2
-
-        elif skill=='stealth':
-            stealth=stealth+2
-        
-        else:
-            print('Invalid Sytax')
-
-    elif number_of_skills =="2":
-        skill=input('What do you want the first skill to be: ')
-        if skill=='might':
-            might=might+1
-
-        elif skill=='arcana':
-            arcana=arcana+1
-            
-        elif skill=='examination':
-            examination=examination+1
-
-        elif skill=='finesse':
-            finesse=finesse+1
-
-        elif skill=='influence':
-            influence=influence+1
-
-        elif skill=='insight':
-            insight=insight+1
-
-        elif skill=='lore':
-            lore=lore+1
-
-        elif skill=='naturecraft':
-            naturecraft=naturecraft+1
-
-        elif skill=='perception':
-            perception=perception+1
-
-        elif skill=='stealth':
-            stealth=stealth+1
-        
-        else:
-            print('Invalid Sytax')
-
-        skill=input('What do you want the seacond skill to be: ')
-        if skill=='might':
-            might=might+1
-
-        elif skill=='arcana':
-            arcana=arcana+1
-            
-        elif skill=='examination':
-            examination=examination+1
-
-        elif skill=='finesse':
-            finesse=finesse+1
-
-        elif skill=='influence':
-            influence=influence+1
-
-        elif skill=='insight':
-            insight=insight+1
-
-        elif skill=='lore':
-            lore=lore+1
-
-        elif skill=='naturecraft':
-            naturecraft=naturecraft+1
-
-        elif skill=='perception':
-            perception=perception+1
-
-        elif skill=='stealth':
-            stealth=stealth+1
-        
-        else:
-            print('Invalid Sytax')
 elif race_chose == 'wydling':
     size='Small'
 elif race_chose == 'fiendkin':
