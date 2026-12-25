@@ -291,6 +291,108 @@ stealth=dex__
 initiative=dex__
 armor=dex__
 
+print(f'Right now your skills are \nArcana: {arcana}\nExamination: {examination}\nFinesse: {finesse}\nInfluence: {influence}\nInsight: {insight}\nLore: {lore}\nMight: {might}\nNaturecraft: {naturecraft}\nPerception: {perception}\nStealth: {stealth}')
+print('You have 4 points into skills of your chose: ')
+skill1=input('What skill do you want to add the first point(you can add stats to a skill more then ones)').lower()
+if skill1== 'arcana':
+    arcana=arcana+1
+elif skill1=='examination':
+    examination=examination+1
+elif skill1=='finesse':
+    finesse=finesse+1
+elif skill1=='influence':
+    influence=influence+1
+elif skill1=='insight':
+    insight=insight+1
+elif skill1=='lore':
+    lore=lore+1
+elif skill1=='might':
+    might=might+1
+elif skill1=='naturecraft':
+    naturecraft=naturecraft+1
+elif skill1=='perception':
+    perception=perception+1
+elif skill1=='stealth':
+    stealth=stealth+1
+else:
+    print('Invalid Syntax')
+    exit()
+
+skill2=input('What skill do you want to add the second point(you can add stats to a skill more then ones)').lower()
+if skill2== 'arcana':
+    arcana=arcana+1
+elif skill2=='examination':
+    examination=examination+1
+elif skill2=='finesse':
+    finesse=finesse+1
+elif skill2=='influence':
+    influence=influence+1
+elif skill2=='insight':
+    insight=insight+1
+elif skill2=='lore':
+    lore=lore+1
+elif skill2=='might':
+    might=might+1
+elif skill2=='naturecraft':
+    naturecraft=naturecraft+1
+elif skill2=='perception':
+    perception=perception+1
+elif skill2=='stealth':
+    stealth=stealth+1
+else:
+    print('Invalid Syntax')
+    exit()
+
+skill3=input('What skill do you want to add the third point(you can add stats to a skill more then ones)').lower()
+if skill3== 'arcana':
+    arcana=arcana+1
+elif skill3=='examination':
+    examination=examination+1
+elif skill3=='finesse':
+    finesse=finesse+1
+elif skill3=='influence':
+    influence=influence+1
+elif skill3=='insight':
+    insight=insight+1
+elif skill3=='lore':
+    lore=lore+1
+elif skill3=='might':
+    might=might+1
+elif skill3=='naturecraft':
+    naturecraft=naturecraft+1
+elif skill3=='perception':
+    perception=perception+1
+elif skill3=='stealth':
+    stealth=stealth+1
+else:
+    print('Invalid Syntax')
+    exit()
+
+skill4=input('What skill do you want to add the fourth point(you can add stats to a skill more then ones)').lower()
+if skill4== 'arcana':
+    arcana=arcana+1
+elif skill4=='examination':
+    examination=examination+1
+elif skill4=='finesse':
+    finesse=finesse+1
+elif skill4=='influence':
+    influence=influence+1
+elif skill4=='insight':
+    insight=insight+1
+elif skill4=='lore':
+    lore=lore+1
+elif skill4=='might':
+    might=might+1
+elif skill4=='naturecraft':
+    naturecraft=naturecraft+1
+elif skill4=='perception':
+    perception=perception+1
+elif skill4=='stealth':
+    stealth=stealth+1
+else:
+    print('Invalid Syntax')
+    exit()
+
 # some of the choses for class
 if class_chose =='berserker':
     if race_chose=='oozling':
@@ -679,6 +781,8 @@ else:
     print('not a race')
     exit()
 os.system('cls')
+
+
 
 print('\n')
 print('Here is all the abilities that were not able to put be on the character sheet.')
